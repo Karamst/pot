@@ -1,0 +1,5 @@
+{
+  "name": "TaskCampus",
+  "description": "A smart, bilingual (Arabic/English) task management platform for students featuring AI task extraction, gamification, and focus tools.",
+  "requestFramePermissions": []
+}
